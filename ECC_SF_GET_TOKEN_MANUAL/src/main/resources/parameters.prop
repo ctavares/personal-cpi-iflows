@@ -1,0 +1,6 @@
+#Wed Aug 12 13:15:21 UTC 2026
+SF_QA7_ClientId=type_client_id
+SF_QA7_ClientSecret=type_client_secret
+ep_sf_base_url=http\://persistent.salesforce.com
+ep_sf_grant_type=client_credentials
+ep_sf_token_path=/services/oauth2/token
